@@ -1,0 +1,15 @@
+{
+  "name": "smart-expense-splitter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Monorepo starter for a Smart Expense Splitter application.",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "cd backend && .\\.venv\\Scripts\\uvicorn app.main:app --reload",
+    "db:up": "docker compose -f infra/docker-compose.yml up -d",
+    "db:down": "docker compose -f infra/docker-compose.yml down"
+  },
+  "workspaces": [
+    "frontend"
+  ]
+}
